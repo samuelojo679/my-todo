@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f5f7">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="page-shell">
+        <header class="topbar">
+            <a class="brand" href="#main" aria-label="My To-Do List home">
+                <span class="brand-name">To-do list</span>
+            </a>
+            <div class="date-chip">
+                <time datetime="2026-11-26">Thursday, November 26, 2026</time>
+            </div>
+        </header>
+
+        <section class="task-app" id="main" aria-labelledby="page-title">
+            <div class="intro">
+                <h1 id="page-title">My To-Do List</h1>
+                <p>A little progress each day adds up to a lot.</p>
+            </div>
+
+            <div class="task-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Your list</h2>
+                        <p>Keep the important things in view.</p>
+                    </div>
+                </div>
+
+                <div class="task-entry">
+                    <label class="visually-hidden" for="input">Task name</label>
+                    <input type="text" placeholder="What would you like to get done?" id="input" autocomplete="off">
+                    <button type="button" onclick="show()">
+                        <span>Add task</span>
+                    </button>
+                </div>
+
+                <div class="list-heading">
+                    <h2>Tasks</h2>
+                    <span>Saved automatically</span>
+                </div>
+                <div id="display" aria-live="polite" aria-label="Your tasks"></div>
+            </div>
+
+            <footer class="page-footer">
+                <span>Saved on this device</span>
+            </footer>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
